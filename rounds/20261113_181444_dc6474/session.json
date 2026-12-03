@@ -1,0 +1,42 @@
+{
+  "people": [
+    {
+      "id": "1f8d409960bc43f8bc960d5820c95dd7",
+      "name": "p1",
+      "mode": "Zero-DCE++",
+      "eye_bounds": [
+        325.4999084472656,
+        160.05337524414062,
+        64.50474548339844
+      ],
+      "capture": {
+        "exposure_us": 3199.998046875,
+        "frame_exposure_us": 3199.0,
+        "requested_fps": null,
+        "camera": "HT-SUA33GC — 045072522211"
+      }
+    },
+    {
+      "id": "93a2405ff25d4d09baf1a84ae8e99bc7",
+      "name": "p2",
+      "mode": "Zero-DCE++",
+      "eye_bounds": [
+        290.392578125,
+        146.80426025390625,
+        62.19091796875
+      ],
+      "capture": {
+        "exposure_us": 3199.998046875,
+        "frame_exposure_us": 3199.0,
+        "requested_fps": null,
+        "camera": "HT-SUA33GC — 045072522211"
+      }
+    }
+  ],
+  "order": [
+    "1f8d409960bc43f8bc960d5820c95dd7",
+    "93a2405ff25d4d09baf1a84ae8e99bc7"
+  ],
+  "answers": {},
+  "phase": "guess"
+}

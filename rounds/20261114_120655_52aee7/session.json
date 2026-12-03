@@ -1,0 +1,45 @@
+{
+  "people": [
+    {
+      "id": "53a281229af04e4cb501d0fa589c549b",
+      "name": "Zubaida",
+      "mode": "Zero-DCE++",
+      "eye_bounds": [
+        176.66952514648438,
+        210.04843139648438,
+        45.36054992675781
+      ],
+      "capture": {
+        "exposure_us": 5000.0,
+        "frame_exposure_us": 5000.0,
+        "requested_fps": null,
+        "camera": "HT-SUA33GC — 045072522211"
+      }
+    },
+    {
+      "id": "007a17ac53c24639a15a5d67e9332928",
+      "name": "busra",
+      "mode": "Zero-DCE++",
+      "eye_bounds": [
+        156.6936798095703,
+        188.93063354492188,
+        45.27432632446289
+      ],
+      "capture": {
+        "exposure_us": 5000.0,
+        "frame_exposure_us": 5000.0,
+        "requested_fps": null,
+        "camera": "HT-SUA33GC — 045072522211"
+      }
+    }
+  ],
+  "order": [
+    "53a281229af04e4cb501d0fa589c549b",
+    "007a17ac53c24639a15a5d67e9332928"
+  ],
+  "answers": {
+    "53a281229af04e4cb501d0fa589c549b": "53a281229af04e4cb501d0fa589c549b",
+    "007a17ac53c24639a15a5d67e9332928": "007a17ac53c24639a15a5d67e9332928"
+  },
+  "phase": "reveal"
+}

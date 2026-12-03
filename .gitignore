@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+*.raw
+*.mp4
+*.avi
+*.pth
+*.pt
+
+Results/
+captures/
+participants/
+.vscode/

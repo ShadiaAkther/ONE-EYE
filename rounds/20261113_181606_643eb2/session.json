@@ -1,0 +1,45 @@
+{
+  "people": [
+    {
+      "id": "c0051a73dd2e4f1a9ac6812dd82e8c4d",
+      "name": "p1",
+      "mode": "Zero-DCE++",
+      "eye_bounds": [
+        346.1435546875,
+        179.7038116455078,
+        67.7535171508789
+      ],
+      "capture": {
+        "exposure_us": 5000.0,
+        "frame_exposure_us": 5000.0,
+        "requested_fps": null,
+        "camera": "HT-SUA33GC — 045072522211"
+      }
+    },
+    {
+      "id": "b21edd9008754cdeb9401c3050fb606e",
+      "name": "p2",
+      "mode": "Zero-DCE++",
+      "eye_bounds": [
+        259.6093444824219,
+        159.36395263671875,
+        64.96318817138672
+      ],
+      "capture": {
+        "exposure_us": 5000.0,
+        "frame_exposure_us": 5000.0,
+        "requested_fps": null,
+        "camera": "HT-SUA33GC — 045072522211"
+      }
+    }
+  ],
+  "order": [
+    "c0051a73dd2e4f1a9ac6812dd82e8c4d",
+    "b21edd9008754cdeb9401c3050fb606e"
+  ],
+  "answers": {
+    "c0051a73dd2e4f1a9ac6812dd82e8c4d": "c0051a73dd2e4f1a9ac6812dd82e8c4d",
+    "b21edd9008754cdeb9401c3050fb606e": "b21edd9008754cdeb9401c3050fb606e"
+  },
+  "phase": "reveal"
+}

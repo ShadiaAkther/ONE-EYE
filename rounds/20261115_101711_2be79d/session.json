@@ -1,0 +1,45 @@
+{
+  "people": [
+    {
+      "id": "91324e081ab74b17995832d620aae7fd",
+      "name": "Sawabe sensei",
+      "mode": "Zero-DCE++",
+      "eye_bounds": [
+        142.22198486328125,
+        186.71200561523438,
+        65.1695785522461
+      ],
+      "capture": {
+        "exposure_us": 5000.0,
+        "frame_exposure_us": 5000.0,
+        "requested_fps": null,
+        "camera": "HT-SUA33GC — 045072522211"
+      }
+    },
+    {
+      "id": "4ac804053def4154b7b73a10f632d838",
+      "name": "Richerd",
+      "mode": "Zero-DCE++",
+      "eye_bounds": [
+        125.23793029785156,
+        321.4632263183594,
+        53.365596771240234
+      ],
+      "capture": {
+        "exposure_us": 5000.0,
+        "frame_exposure_us": 5000.0,
+        "requested_fps": null,
+        "camera": "HT-SUA33GC — 045072522211"
+      }
+    }
+  ],
+  "order": [
+    "91324e081ab74b17995832d620aae7fd",
+    "4ac804053def4154b7b73a10f632d838"
+  ],
+  "answers": {
+    "91324e081ab74b17995832d620aae7fd": "4ac804053def4154b7b73a10f632d838",
+    "4ac804053def4154b7b73a10f632d838": "4ac804053def4154b7b73a10f632d838"
+  },
+  "phase": "reveal"
+}
