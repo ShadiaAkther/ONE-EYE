@@ -1,0 +1,32 @@
+
+name: 4 - Performance test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  performance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.11'
+
+      - name: Install headless test dependencies
+        run: |
+          python -m pip install numpy opencv-python-headless Pillow
+
+      - name: Run ONE-EYE performance benchmark
+        run: |
+          python -m unittest discover -s ci -p 'test_performance.py' -v
