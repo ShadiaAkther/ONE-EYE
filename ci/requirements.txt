@@ -1,0 +1,4 @@
+# Run these in a dedicated CI environment, separate from the desktop game.
+numpy==1.26.4
+Pillow==11.3.0
+opencv-python-headless==4.11.0.86
