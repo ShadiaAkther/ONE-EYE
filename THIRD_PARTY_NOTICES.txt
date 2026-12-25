@@ -1,0 +1,25 @@
+Zero-DCE++
+Authors: Chongyi Li, Chunle Guo and Chen Change Loy
+Source: https://github.com/Li-Chongyi/Zero-DCE_extension
+The bundled model.py and Epoch99.pth are unmodified upstream files.
+The upstream README states: "The code is made available for academic research
+purpose only. Under Attribution-NonCommercial 4.0 International License."
+License: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Citation: Learning to Enhance Low-Light Image via Zero-Reference Deep Curve
+Estimation, IEEE TPAMI (2021), doi:10.1109/TPAMI.2021.3063604.
+
+MediaPipe Face Landmarker
+Source: Google / MediaPipe
+https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker
+Bundled model:
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+MediaPipe project: https://github.com/google-ai-edge/mediapipe
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+Other dependencies retain their own upstream license terms.
+
+HuaTeng / MindVision camera SDK Python binding (mvsdk.py)
+Retained unchanged from the previously supplied camera application package.
+Native Windows SDK binaries and drivers are NOT bundled. Install the vendor's
+Windows SDK and use it under its own license terms.
+Vendor support: https://www.huatengvision.com/download/1/
